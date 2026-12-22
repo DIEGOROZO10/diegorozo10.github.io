@@ -3,6 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+(function () {
+  var q = new URLSearchParams(location.search).get('lang'), saved = null;
+  if (q !== 'es' && q !== 'en') q = null;
+  try { if (q) localStorage.setItem('lang', q); saved = localStorage.getItem('lang'); } catch (e) {}
+  var device = (navigator.languages && navigator.languages[0]) || navigator.language || 'es';
+  var lang = q || (saved === 'es' || saved === 'en' ? saved : (/^es/i.test(device) ? 'es' : 'en'));
+  if (lang === 'en') { location.replace('en/' + location.hash); return; }
+  if (q) history.replaceState(null, '', location.pathname + location.hash);
+})();
+</script>
 <title>Diego Rozo · Especialista técnico-funcional Dynamics 365 F&amp;O</title>
 <meta name="description" content="Diego Armando Rozo Lozano: desarrollo, análisis funcional, proyectos y preventa en Microsoft Dynamics 365 Finance and Operations.">
 <meta property="og:title" content="Diego Rozo · Especialista técnico-funcional Dynamics 365 F&amp;O">
@@ -20,7 +31,7 @@ a{color:#E8EDF7;text-decoration:none}a:hover{color:#FFFFFF}
 .cc:hover{border-color:#34446A;background:#131C31}
 .chip{display:inline-flex;align-items:center;padding:6px 12px;border:1px solid #26365A;border-radius:999px;background:#0D1324;font-size:14px;line-height:1.4;color:#C9D2E3}
 @media (max-width: 640px){.lt{display:none}}
-@media (max-width: 1099px){.navl{order:3;width:100%;flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none}.navl a{white-space:nowrap}}
+@media (max-width: 1199px){.navl{order:3;width:100%;flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none}.navl a{white-space:nowrap}}
 section[id]{scroll-margin-top:88px}
 .barra{position:sticky;top:0;z-index:20;background:#0A0F1C;border-bottom:1px solid #1A2440}
 .barra header{padding-top:12px!important;padding-bottom:12px!important}
@@ -41,7 +52,15 @@ summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:n
 summary:hover h3{color:#FFFFFF}
 .mas{transition:transform .15s}details[open] .mas{transform:rotate(45deg)}
 @media (prefers-reduced-motion: reduce){.mas{transition:none}}
-@media (max-width: 1099px){section[id]{scroll-margin-top:136px}.barra header{padding-top:10px!important;padding-bottom:4px!important}}
+@media (max-width: 1199px){section[id]{scroll-margin-top:136px}.barra header{padding-top:10px!important;padding-bottom:4px!important}}
+</style>
+<link rel="alternate" hreflang="es" href="https://diegorozo10.github.io/">
+<link rel="alternate" hreflang="en" href="https://diegorozo10.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://diegorozo10.github.io/">
+<style data-idioma>
+.idioma{display:flex;padding:3px;border:1px solid #22304D;border-radius:999px;font-family:'JetBrains Mono',monospace;font-size:12px}
+.idioma a{display:inline-flex;align-items:center;justify-content:center;min-width:38px;height:32px;border-radius:999px;color:#C9D2E3;text-decoration:none}
+.idioma a[aria-current]{background:#6AA8FF;color:#0A0F1C;font-weight:600}
 </style>
 </head>
 <body>
@@ -64,6 +83,7 @@ summary:hover h3{color:#FFFFFF}
 <a class="nl" href="#formacion" style="padding: 10px 0">Formación</a>
 </nav>
 <div style="display: flex; align-items: center; gap: 12px; position: relative">
+<div class="idioma" role="group" aria-label="Idioma"><a aria-current="true" href="./" lang="es">ES</a><a href="en/?lang=en" lang="en" hreflang="en" aria-label="View this page in English">EN</a></div>
 <a href="#contacto" style="display: inline-flex; align-items: center; height: 44px; padding: 0 20px; border-radius: 10px; background: #6AA8FF; color: #0A0F1C; font-weight: 600; font-size: 14px">Contactar</a>
 </div>
 </header>
@@ -595,5 +615,6 @@ Descargar hoja de vida (PDF)</a>
   alDesplazar();
 })();
 </script>
+<script>document.querySelectorAll('.idioma a[href*="lang="]').forEach(function (a) { a.addEventListener('click', function () { a.setAttribute('href', a.getAttribute('href').split('#')[0] + location.hash); }); });</script>
 </body>
 </html>

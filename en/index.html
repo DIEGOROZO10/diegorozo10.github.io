@@ -1,0 +1,616 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+(function () {
+  if (new URLSearchParams(location.search).get('lang') !== 'en') return;
+  try { localStorage.setItem('lang', 'en'); } catch (e) {}
+  history.replaceState(null, '', location.pathname + location.hash);
+})();
+</script>
+<title>Diego Rozo · Dynamics 365 F&amp;O Technical-Functional Specialist</title>
+<meta name="description" content="Diego Armando Rozo Lozano: development, functional analysis, projects and presales in Microsoft Dynamics 365 Finance and Operations.">
+<meta property="og:title" content="Diego Rozo · Dynamics 365 F&amp;O Technical-Functional Specialist">
+<meta property="og:description" content="Diego Armando Rozo Lozano: development, functional analysis, projects and presales in Microsoft Dynamics 365 Finance and Operations.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%230A0F1C'/%3E%3Ctext x='20' y='26' font-family='Arial' font-size='16' font-weight='700' text-anchor='middle' fill='%236AA8FF'%3EDR%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0A0F1C}
+*,*::before,*::after{box-sizing:border-box}
+h1,h2,h3{text-wrap:balance}
+a{color:#E8EDF7;text-decoration:none}a:hover{color:#FFFFFF}
+.nl{color:#A3AEC4}.nl:hover{color:#E8EDF7}
+.gh:hover{border-color:#6AA8FF;color:#FFFFFF}
+.cc:hover{border-color:#34446A;background:#131C31}
+.chip{display:inline-flex;align-items:center;padding:6px 12px;border:1px solid #26365A;border-radius:999px;background:#0D1324;font-size:14px;line-height:1.4;color:#C9D2E3}
+@media (max-width: 640px){.lt{display:none}}
+@media (max-width: 1199px){.navl{order:3;width:100%;flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none}.navl a{white-space:nowrap}}
+section[id]{scroll-margin-top:88px}
+.barra{position:sticky;top:0;z-index:20;background:#0A0F1C;border-bottom:1px solid #1A2440}
+.barra header{padding-top:12px!important;padding-bottom:12px!important}
+[data-sec="sobre-mi"] .navl a[href="#sobre-mi"],[data-sec="proceso"] .navl a[href="#proceso"],[data-sec="servicios"] .navl a[href="#servicios"],[data-sec="casos"] .navl a[href="#casos"],[data-sec="experiencia"] .navl a[href="#experiencia"],[data-sec="notas"] .navl a[href="#notas"],[data-sec="habilidades"] .navl a[href="#habilidades"],[data-sec="formacion"] .navl a[href="#formacion"]{color:#FFFFFF;box-shadow:inset 0 -2px 0 var(--ac,#6AA8FF)}
+.pbtn{font:inherit;font-size:15px;cursor:pointer;min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid #34446A;background:transparent;color:#C9D2E3}
+.pbtn:hover{border-color:var(--ac,#6AA8FF)}
+.pbtn[aria-pressed="true"]{background:#E8EDF7;border-color:#E8EDF7;color:#0A0F1C;font-weight:600}
+.pf,.rel,.pp{display:none}
+[data-perfil="todos"] .pf-todos,[data-perfil="dev"] .pf-dev,[data-perfil="fun"] .pf-fun,[data-perfil="lid"] .pf-lid,[data-perfil="ven"] .pf-ven{display:block}
+[data-perfil="dev"] .caso[data-p~="dev"],[data-perfil="fun"] .caso[data-p~="fun"],[data-perfil="lid"] .caso[data-p~="lid"],[data-perfil="ven"] .caso[data-p~="ven"]{order:-1;box-shadow:0 0 0 2px var(--ac,#6AA8FF)}
+[data-perfil="dev"] .caso[data-p~="dev"] .rel,[data-perfil="fun"] .caso[data-p~="fun"] .rel,[data-perfil="lid"] .caso[data-p~="lid"] .rel,[data-perfil="ven"] .caso[data-p~="ven"] .rel{display:inline-flex}
+[data-perfil="dev"] .chip[data-p~="dev"],[data-perfil="fun"] .chip[data-p~="fun"],[data-perfil="lid"] .chip[data-p~="lid"],[data-perfil="ven"] .chip[data-p~="ven"]{background:#13284A;border-color:var(--ac,#6AA8FF);color:#FFFFFF}
+.paso{font:inherit;cursor:pointer;flex:1 1 150px;min-height:76px;display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:12px 14px;text-align:left;border-radius:14px;border:1.5px solid #22304D;background:#10172A;color:#E8EDF7}
+.paso:hover{border-color:#4A5D88}
+.paso[aria-pressed="true"]{border-color:var(--ac,#6AA8FF);background:#14203A}
+[data-paso="1"] .pp-1,[data-paso="2"] .pp-2,[data-paso="3"] .pp-3,[data-paso="4"] .pp-4,[data-paso="5"] .pp-5,[data-paso="6"] .pp-6{display:flex}
+summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+summary:hover h3{color:#FFFFFF}
+.mas{transition:transform .15s}details[open] .mas{transform:rotate(45deg)}
+@media (prefers-reduced-motion: reduce){.mas{transition:none}}
+@media (max-width: 1199px){section[id]{scroll-margin-top:136px}.barra header{padding-top:10px!important;padding-bottom:4px!important}}
+</style>
+<link rel="alternate" hreflang="es" href="https://diegorozo10.github.io/">
+<link rel="alternate" hreflang="en" href="https://diegorozo10.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://diegorozo10.github.io/">
+<style data-idioma>
+.idioma{display:flex;padding:3px;border:1px solid #22304D;border-radius:999px;font-family:'JetBrains Mono',monospace;font-size:12px}
+.idioma a{display:inline-flex;align-items:center;justify-content:center;min-width:38px;height:32px;border-radius:999px;color:#C9D2E3;text-decoration:none}
+.idioma a[aria-current]{background:#6AA8FF;color:#0A0F1C;font-weight:600}
+</style>
+</head>
+<body>
+<div id="raiz" data-perfil="todos" data-paso="1" data-sec="" style="--ac: #6AA8FF; min-height: 100vh; background: #0A0F1C; color: #E8EDF7; font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.6">
+
+<div class="barra">
+<header style="max-width: 1200px; margin: 0 auto; padding: 20px clamp(20px, 5vw, 48px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 28px">
+<a href="#inicio" style="display: flex; align-items: center; gap: 12px">
+<span style="width: 40px; height: 40px; border-radius: 10px; border: 1.5px solid #6AA8FF; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 15px; color: #6AA8FF">DR</span>
+<span class="lt" style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 17px">Diego Rozo</span>
+</a>
+<nav class="navl" aria-label="Sections" style="display: flex; flex-wrap: wrap; gap: 4px 22px; font-size: 14px">
+<a class="nl" href="#sobre-mi" style="padding: 10px 0">About</a>
+<a class="nl" href="#proceso" style="padding: 10px 0">Process</a>
+<a class="nl" href="#servicios" style="padding: 10px 0">Services</a>
+<a class="nl" href="#casos" style="padding: 10px 0">Cases</a>
+<a class="nl" href="#experiencia" style="padding: 10px 0">Experience</a>
+<a class="nl" href="#notas" style="padding: 10px 0">Notes</a>
+<a class="nl" href="#habilidades" style="padding: 10px 0">Skills</a>
+<a class="nl" href="#formacion" style="padding: 10px 0">Education</a>
+</nav>
+<div style="display: flex; align-items: center; gap: 12px; position: relative">
+<div class="idioma" role="group" aria-label="Language"><a href="../?lang=es" lang="es" hreflang="es" aria-label="Ver esta página en español">ES</a><a aria-current="true" href="./" lang="en">EN</a></div>
+<a href="#contacto" style="display: inline-flex; align-items: center; height: 44px; padding: 0 20px; border-radius: 10px; background: #6AA8FF; color: #0A0F1C; font-weight: 600; font-size: 14px">Contact</a>
+</div>
+</header>
+<div id="avance" aria-hidden="true" style="height: 3px; width: 0%; background: #6AA8FF"></div>
+</div>
+
+<section id="inicio" style="max-width: 1200px; margin: 0 auto; padding: clamp(32px, 5vw, 64px) clamp(20px, 5vw, 48px) clamp(40px, 6vw, 64px); display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #6AA8FF">Microsoft Dynamics 365 Finance &amp; Operations</p>
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(44px, 6.2vw, 80px); line-height: 1.02; letter-spacing: -0.025em">Diego Armando<br>Rozo Lozano</h1>
+<p style="margin: 0; max-width: 680px; font-family: 'Space Grotesk', sans-serif; font-size: clamp(21px, 2.3vw, 27px); line-height: 1.35; font-weight: 500">Technical-functional specialist focused on Microsoft Dynamics 365 F&amp;O.</p>
+<div aria-label="Areas of work" style="display: flex; flex-wrap: wrap; gap: 8px">
+<span class="chip" style="border-color: #34507F; color: #E8EDF7">X++ development</span>
+<span class="chip" style="border-color: #34507F; color: #E8EDF7">Functional analysis</span>
+<span class="chip" style="border-color: #34507F; color: #E8EDF7">Project leadership</span>
+<span class="chip" style="border-color: #34507F; color: #E8EDF7">ERP presales and sales</span>
+</div>
+<p style="margin: 0; max-width: 620px; font-size: 17px; color: #A3AEC4">I combine my background as an X++ developer with functional consulting, project coordination and presales. I have more than 5 years in multi-country implementations, AX 2012 to D365 migrations and support for retail, public sector, financial services and manufacturing in Latin America.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 8px">
+<a href="#casos" style="display: inline-flex; align-items: center; height: 48px; padding: 0 24px; border-radius: 10px; background: #6AA8FF; color: #0A0F1C; font-weight: 600; font-size: 15px">View project cases</a>
+<a class="gh" href="../Diego_Armando_Rozo_Lozano_CV.pdf" download="Diego_Armando_Rozo_Lozano_CV.pdf" style="display: inline-flex; align-items: center; gap: 8px; height: 48px; padding: 0 22px; border-radius: 10px; border: 1px solid #34446A; color: #E8EDF7; font-weight: 500; font-size: 15px">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"></path><path d="m7 10 5 5 5-5"></path><path d="M5 21h14"></path></svg>
+Download CV (Spanish)</a>
+<a class="gh" href="https://wa.me/573114504851" style="display: inline-flex; align-items: center; gap: 8px; height: 48px; padding: 0 22px; border-radius: 10px; border: 1px solid #34446A; color: #E8EDF7; font-weight: 500; font-size: 15px">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.7-5.2A8.5 8.5 0 1 1 21 12Z"></path></svg>
+WhatsApp</a>
+</div>
+<p style="margin: 0; font-size: 14px; color: #7F8BA3">Colombia · Senior Consultant at Deloitte · Native Spanish, B1 English</p>
+</div>
+<div style="flex: 1 1 300px; max-width: 380px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<img src="../img/foto-principal.jpg" alt="Diego Armando Rozo Lozano, arms crossed, with a lit city at night behind him" width="800" height="1000" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; background: #131B2F; border: 1px solid #22304D; border-radius: 20px">
+<div style="display: flex; align-items: center; gap: 12px; padding: 14px 16px; background: #10172A; border: 1px solid #22304D; border-radius: 14px">
+<span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 999px; background: #6AA8FF; flex: none"></span>
+<span style="font-size: 14px; color: #C9D2E3">Now: Senior D365 F&amp;O Consultant · functional and ERP solutions</span>
+</div>
+</div>
+</section>
+
+<section aria-label="Key results" style="border-top: 1px solid #1A2440; border-bottom: 1px solid #1A2440; background: #0D1324">
+<div style="max-width: 1200px; margin: 0 auto; padding: 36px clamp(20px, 5vw, 48px); display: flex; flex-wrap: wrap; gap: 28px 32px">
+<div style="flex: 1 1 150px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 38px; font-weight: 600; line-height: 1; color: #6AA8FF">5+</span><span style="font-size: 14px; line-height: 1.45; color: #A3AEC4">years in the Microsoft Dynamics ecosystem</span></div>
+<div style="flex: 1 1 150px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 38px; font-weight: 600; line-height: 1; color: #6AA8FF">5</span><span style="font-size: 14px; line-height: 1.45; color: #A3AEC4">countries in one implementation, through go-live</span></div>
+<div style="flex: 1 1 150px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 38px; font-weight: 600; line-height: 1; color: #6AA8FF">4</span><span style="font-size: 14px; line-height: 1.45; color: #A3AEC4">sectors: retail, public, financial and manufacturing</span></div>
+<div style="flex: 1 1 150px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 38px; font-weight: 600; line-height: 1; color: #6AA8FF">25%</span><span style="font-size: 14px; line-height: 1.45; color: #A3AEC4">more efficiency in electronic payment processes</span></div>
+<div style="flex: 1 1 150px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 38px; font-weight: 600; line-height: 1; color: #6AA8FF">30%</span><span style="font-size: 14px; line-height: 1.45; color: #A3AEC4">less deployment time through automation</span></div>
+<div style="flex: 1 1 150px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 38px; font-weight: 600; line-height: 1; color: #6AA8FF">20%</span><span style="font-size: 14px; line-height: 1.45; color: #A3AEC4">more traceability with custom integrations</span></div>
+</div>
+</section>
+
+<section id="sobre-mi" style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 5vw, 64px) clamp(20px, 5vw, 48px) 0; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 32px 56px">
+<figure style="margin: 0; flex: 1 1 340px; max-width: 460px; min-width: 0; position: relative">
+<img src="../img/sobre-mi.jpg" alt="Diego Armando Rozo Lozano smiling, sitting at a viewpoint with a city and mountains behind him" width="810" height="540" style="display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; background: #131B2F; border: 1px solid #22304D; border-radius: 20px">
+<figcaption style="position: absolute; left: 14px; bottom: 14px; padding: 5px 12px; border-radius: 999px; background: rgba(10, 15, 28, 0.8); border: 1px solid #26365A; font-size: 13px; line-height: 1.4; color: #E8EDF7">Outside the office</figcaption>
+</figure>
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #6AA8FF">About</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.12; letter-spacing: -0.015em">I understand the business and also the code behind it.</h2>
+<p style="margin: 0; font-size: 17px; color: #A3AEC4">I'm an electronics engineer with a postgraduate specialization in Project Management. I started out developing in X++ and today I lead functional analysis and solution design in Dynamics 365 F&amp;O. That technical foundation lets me propose solutions the development team can build and the business actually uses.</p>
+</div>
+</div>
+</section>
+
+<section id="enfoque" aria-labelledby="enfoque-t" style="max-width: 1200px; margin: 0 auto; padding: 40px clamp(20px, 5vw, 48px) 0; display: flex; flex-direction: column; gap: 20px">
+<h3 id="enfoque-t" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600">What I focus on</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<div style="flex: 1 1 300px; min-width: 0; display: flex; gap: 14px; align-items: flex-start; padding: 18px 20px; border: 1px solid #22304D; border-radius: 14px">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6AA8FF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><circle cx="9" cy="20" r="1.3"></circle><circle cx="18" cy="20" r="1.3"></circle><path d="M2 3h3l2.6 12.2a1.5 1.5 0 0 0 1.5 1.2h8.8a1.5 1.5 0 0 0 1.5-1.1L21 8H6"></path></svg>
+<div><span style="display: block; font-weight: 600">Procurement and requisitions</span><span style="font-size: 14px; color: #A3AEC4">The procure-to-pay cycle and its approval workflows.</span></div>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; display: flex; gap: 14px; align-items: flex-start; padding: 18px 20px; border: 1px solid #22304D; border-radius: 14px">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6AA8FF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><rect x="2" y="5" width="20" height="14" rx="2"></rect><path d="M2 10h20"></path><path d="M6 15h4"></path></svg>
+<div><span style="display: block; font-weight: 600">Electronic payments</span><span style="font-size: 14px; color: #A3AEC4">Payment proposals, bank files and reconciliation.</span></div>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; display: flex; gap: 14px; align-items: flex-start; padding: 18px 20px; border: 1px solid #22304D; border-radius: 14px">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6AA8FF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><path d="M3 21h18"></path><path d="M5 21V10"></path><path d="M19 21V10"></path><path d="M9 21v-7"></path><path d="M15 21v-7"></path><path d="m2 10 10-6 10 6"></path></svg>
+<div><span style="display: block; font-weight: 600">Public sector budgeting</span><span style="font-size: 14px; color: #A3AEC4">Budget control and localizations for Latin America.</span></div>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; display: flex; gap: 14px; align-items: flex-start; padding: 18px 20px; border: 1px solid #22304D; border-radius: 14px">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6AA8FF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><path d="M9 7H6a5 5 0 0 0 0 10h3"></path><path d="M15 7h3a5 5 0 0 1 0 10h-3"></path><path d="M8 12h8"></path></svg>
+<div><span style="display: block; font-weight: 600">Integrations</span><span style="font-size: 14px; color: #A3AEC4">REST and SOAP APIs, data entities and DMF.</span></div>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; display: flex; gap: 14px; align-items: flex-start; padding: 18px 20px; border: 1px solid #22304D; border-radius: 14px">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6AA8FF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><path d="M4 7h13"></path><path d="m14 3 4 4-4 4"></path><path d="M20 17H7"></path><path d="m10 13-4 4 4 4"></path></svg>
+<div><span style="display: block; font-weight: 600">AX 2012 migrations</span><span style="font-size: 14px; color: #A3AEC4">Moving customizations to D365 F&amp;O without losing functionality.</span></div>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; display: flex; gap: 14px; align-items: flex-start; padding: 18px 20px; border: 1px solid #22304D; border-radius: 14px">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6AA8FF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8Z"></path><path d="M19 15v4"></path><path d="M17 17h4"></path></svg>
+<div><span style="display: block; font-weight: 600">AI applied to ERP</span><span style="font-size: 14px; color: #A3AEC4">Agents with Copilot Studio and assistants such as Claude.</span></div>
+</div>
+</div>
+</section>
+
+<section id="proceso" style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 5vw, 64px) clamp(20px, 5vw, 48px) 0; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #6AA8FF">How I work</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.12; letter-spacing: -0.015em">From discovery to go-live</h2>
+<p style="margin: 0; color: #A3AEC4">Tap a stage to see what I do and what I deliver.</p>
+</div>
+<div role="group" aria-label="Project stages" style="display: flex; flex-wrap: wrap; gap: 10px">
+<button type="button" class="paso" data-sbtn="1" aria-pressed="true"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A96AD">01</span><span style="font-weight: 600; font-size: 15px; line-height: 1.3">Discovery</span></button>
+<button type="button" class="paso" data-sbtn="2" aria-pressed="false"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A96AD">02</span><span style="font-weight: 600; font-size: 15px; line-height: 1.3">Fit-gap analysis</span></button>
+<button type="button" class="paso" data-sbtn="3" aria-pressed="false"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A96AD">03</span><span style="font-weight: 600; font-size: 15px; line-height: 1.3">Design</span></button>
+<button type="button" class="paso" data-sbtn="4" aria-pressed="false"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A96AD">04</span><span style="font-weight: 600; font-size: 15px; line-height: 1.3">Build</span></button>
+<button type="button" class="paso" data-sbtn="5" aria-pressed="false"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A96AD">05</span><span style="font-weight: 600; font-size: 15px; line-height: 1.3">Testing</span></button>
+<button type="button" class="paso" data-sbtn="6" aria-pressed="false"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A96AD">06</span><span style="font-weight: 600; font-size: 15px; line-height: 1.3">Go-live</span></button>
+</div>
+<div aria-live="polite">
+<div class="pp pp-1" style="flex-wrap: wrap; gap: 16px">
+<div style="flex: 1 1 320px; min-width: 0; padding: 20px 24px; background: #10172A; border: 1px solid #22304D; border-radius: 16px"><span style="display: block; font-size: 13px; color: #8A96AD">What I do</span><span style="font-size: 17px">Meetings with the business to understand its processes and gather requirements.</span></div>
+<div style="flex: 1 1 320px; min-width: 0; padding: 20px 24px; background: #0D1324; border: 1px solid #22304D; border-radius: 16px"><span style="display: block; font-size: 13px; color: #6AA8FF">What I deliver</span><span style="font-size: 17px">Documented processes and a list of requirements.</span></div>
+</div>
+<div class="pp pp-2" style="flex-wrap: wrap; gap: 16px">
+<div style="flex: 1 1 320px; min-width: 0; padding: 20px 24px; background: #10172A; border: 1px solid #22304D; border-radius: 16px"><span style="display: block; font-size: 13px; color: #8A96AD">What I do</span><span style="font-size: 17px">I compare each requirement with what D365 F&amp;O solves out of the box.</span></div>
+<div style="flex: 1 1 320px; min-width: 0; padding: 20px 24px; background: #0D1324; border: 1px solid #22304D; border-radius: 16px"><span style="display: block; font-size: 13px; color: #6AA8FF">What I deliver</span><span style="font-size: 17px">Identified gaps and functional scope.</span></div>
+</div>
+<div class="pp pp-3" style="flex-wrap: wrap; gap: 16px">
+<div style="flex: 1 1 320px; min-width: 0; padding: 20px 24px; background: #10172A; border: 1px solid #22304D; border-radius: 16px"><span style="display: block; font-size: 13px; color: #8A96AD">What I do</span><span style="font-size: 17px">I design the solution and estimate the effort with development and architecture.</span></div>
+<div style="flex: 1 1 320px; min-width: 0; padding: 20px 24px; background: #0D1324; border: 1px solid #22304D; border-radius: 16px"><span style="display: block; font-size: 13px; color: #6AA8FF">What I deliver</span><span style="font-size: 17px">Functional design and estimates.</span></div>
+</div>
+<div class="pp pp-4" style="flex-wrap: wrap; gap: 16px">
+<div style="flex: 1 1 320px; min-width: 0; padding: 20px 24px; background: #10172A; border: 1px solid #22304D; border-radius: 16px"><span style="display: block; font-size: 13px; color: #8A96AD">What I do</span><span style="font-size: 17px">Configuration and, when needed, X++ development and REST and SOAP integrations.</span></div>
+<div style="flex: 1 1 320px; min-width: 0; padding: 20px 24px; background: #0D1324; border: 1px solid #22304D; border-radius: 16px"><span style="display: block; font-size: 13px; color: #6AA8FF">What I deliver</span><span style="font-size: 17px">Documented configurations and developments.</span></div>
+</div>
+<div class="pp pp-5" style="flex-wrap: wrap; gap: 16px">
+<div style="flex: 1 1 320px; min-width: 0; padding: 20px 24px; background: #10172A; border: 1px solid #22304D; border-radius: 16px"><span style="display: block; font-size: 13px; color: #8A96AD">What I do</span><span style="font-size: 17px">I coordinate UAT, QA and regression testing before deployment.</span></div>
+<div style="flex: 1 1 320px; min-width: 0; padding: 20px 24px; background: #0D1324; border: 1px solid #22304D; border-radius: 16px"><span style="display: block; font-size: 13px; color: #6AA8FF">What I deliver</span><span style="font-size: 17px">Tested scenarios and documented defects.</span></div>
+</div>
+<div class="pp pp-6" style="flex-wrap: wrap; gap: 16px">
+<div style="flex: 1 1 320px; min-width: 0; padding: 20px 24px; background: #10172A; border: 1px solid #22304D; border-radius: 16px"><span style="display: block; font-size: 13px; color: #8A96AD">What I do</span><span style="font-size: 17px">I support the move to production, train users and help define the support model.</span></div>
+<div style="flex: 1 1 320px; min-width: 0; padding: 20px 24px; background: #0D1324; border: 1px solid #22304D; border-radius: 16px"><span style="display: block; font-size: 13px; color: #6AA8FF">What I deliver</span><span style="font-size: 17px">Trained users and a support model.</span></div>
+</div>
+</div>
+</section>
+
+<section id="servicios" style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 5vw, 64px) clamp(20px, 5vw, 48px) 0; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 760px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #6AA8FF">Services</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.12; letter-spacing: -0.015em">How I can help you</h2>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<div class="cc" style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 16px; padding: 28px; background: #10172A; border: 1px solid #22304D; border-radius: 18px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#6AA8FF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"></rect><path d="M8 21h8"></path><path d="M7 9h6"></path><path d="M7 13h10"></path></svg>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; line-height: 1.25">Companies implementing D365 F&amp;O</h3>
+<p style="margin: 0; color: #A3AEC4">Requirements gathering, fit-gap analysis, solution design and UAT coordination through go-live.</p>
+<p style="margin: auto 0 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7F8BA3">Fit-gap · UAT · Go-live</p>
+</div>
+<div class="cc" style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 16px; padding: 28px; background: #10172A; border: 1px solid #22304D; border-radius: 18px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#6AA8FF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7 3 12l5 5"></path><path d="m16 7 5 5-5 5"></path><path d="m14 4-4 16"></path></svg>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; line-height: 1.25">Independent projects and support</h3>
+<p style="margin: 0; color: #A3AEC4">Enhancements to your ERP, REST and SOAP integrations, and AX 2012 to D365 F&amp;O migrations, with clear documentation for your team.</p>
+<p style="margin: auto 0 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7F8BA3">X++ · Integrations · AX 2012</p>
+</div>
+<div class="cc" style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 16px; padding: 28px; background: #10172A; border: 1px solid #22304D; border-radius: 18px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#6AA8FF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"></path><path d="M5 21V10"></path><path d="M19 21V10"></path><path d="M9 21v-7"></path><path d="M15 21v-7"></path><path d="m2 10 10-6 10 6"></path></svg>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; line-height: 1.25">Public sector organizations</h3>
+<p style="margin: 0; color: #A3AEC4">Public budgeting, electronic payments and localizations for Latin America, with previous experience leading IT at a city hall.</p>
+<p style="margin: auto 0 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7F8BA3">Public budgeting · Electronic payments</p>
+</div>
+</div>
+</section>
+
+<section id="casos" style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 5vw, 64px) clamp(20px, 5vw, 48px) 0; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 760px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #6AA8FF">Project cases</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.12; letter-spacing: -0.015em">The challenge, what I did and the result</h2>
+<p style="margin: 0; font-size: 17px; color: #A3AEC4">For confidentiality, I describe clients by their industry, not by name.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px; padding: 20px 24px; border: 1px solid #22304D; border-radius: 18px; background: #0D1324">
+<span style="font-weight: 600">What profile are you looking for?</span>
+<div role="group" aria-label="Profile" style="display: flex; flex-wrap: wrap; gap: 8px">
+<button type="button" class="pbtn" data-pbtn="todos" aria-pressed="true">All</button>
+<button type="button" class="pbtn" data-pbtn="dev" aria-pressed="false">Developer</button>
+<button type="button" class="pbtn" data-pbtn="fun" aria-pressed="false">Functional consultant</button>
+<button type="button" class="pbtn" data-pbtn="lid" aria-pressed="false">Project lead</button>
+<button type="button" class="pbtn" data-pbtn="ven" aria-pressed="false">ERP sales</button>
+</div>
+<div aria-live="polite" style="color: #C9D2E3">
+<p class="pf pf-todos" style="margin: 0">Pick a profile to highlight the matching cases and skills.</p>
+<p class="pf pf-dev" style="margin: 0"><strong>D365 F&amp;O developer.</strong> X++, AOT object extensions, REST and SOAP integrations, data entities and AX 2012 migrations.</p>
+<p class="pf pf-fun" style="margin: 0"><strong>Functional consultant.</strong> Requirements gathering, fit-gap analysis, solution design and UAT testing, with experience in procurement, electronic payments and public budgeting.</p>
+<p class="pf pf-lid" style="margin: 0"><strong>Project lead.</strong> I coordinate development, architecture, sales and business teams. Postgraduate specialization in Project Management and experience leading IT at a city hall.</p>
+<p class="pf pf-ven" style="margin: 0"><strong>ERP sales.</strong> Presales-to-delivery handover with scope, functional documentation and estimates, plus strategic account management.</p>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+
+<article class="caso" data-p="fun lid ven" style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 18px; padding: 28px; background: #10172A; border: 1px solid #22304D; border-radius: 20px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #A3AEC4">Retail · 5 countries</span>
+<span style="padding: 2px 10px; border-radius: 999px; background: #13284A; color: #9CC4FF; font-size: 12px; font-weight: 600">Live in production</span>
+</div>
+<span class="rel" style="align-self: flex-start; padding: 2px 10px; border-radius: 999px; background: #6AA8FF; color: #0A0F1C; font-size: 12px; font-weight: 600">Relevant for this profile</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 600; line-height: 1.25">Multi-country D365 F&amp;O implementation</h3>
+<div aria-hidden="true" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 12px; font-family: 'JetBrains Mono', monospace">
+<span class="chip" style="font-size: 12px; padding: 4px 10px">Peru</span><span class="chip" style="font-size: 12px; padding: 4px 10px">Colombia</span><span class="chip" style="font-size: 12px; padding: 4px 10px">Bolivia</span><span class="chip" style="font-size: 12px; padding: 4px 10px">Chile</span><span class="chip" style="font-size: 12px; padding: 4px 10px">Ecuador</span>
+<span style="display: inline-flex; align-items: center; gap: 6px; white-space: nowrap"><span style="color: #7F8BA3; padding: 0 2px">→</span><span style="padding: 4px 10px; border-radius: 999px; border: 1px solid #6AA8FF; color: #6AA8FF">One ERP</span></span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px">
+<p style="margin: 0; color: #A3AEC4"><strong style="color: #E8EDF7; font-weight: 600">Challenge: </strong>bring the operations of five Latin American countries onto a single ERP.</p>
+<p style="margin: 0; color: #A3AEC4"><strong style="color: #E8EDF7; font-weight: 600">What I did: </strong>needs analysis, functional design, and configuration and testing of procurement with approval workflows in UAT.</p>
+<p style="margin: 0; color: #A3AEC4"><strong style="color: #6AA8FF; font-weight: 600">Result: </strong>the ERP went live; today I help define the support model for 2027.</p>
+</div>
+</article>
+
+<article class="caso" data-p="fun lid ven" style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 18px; padding: 28px; background: #10172A; border: 1px solid #22304D; border-radius: 20px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #A3AEC4">Direct sales · Mexico</span>
+<span style="padding: 2px 10px; border-radius: 999px; background: #3A2C10; color: #F5C16C; font-size: 12px; font-weight: 600">In progress</span>
+</div>
+<span class="rel" style="align-self: flex-start; padding: 2px 10px; border-radius: 999px; background: #6AA8FF; color: #0A0F1C; font-size: 12px; font-weight: 600">Relevant for this profile</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 600; line-height: 1.25">Discovery alongside an SAP operation</h3>
+<div aria-hidden="true" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 12px; font-family: 'JetBrains Mono', monospace">
+<span class="chip" style="font-size: 12px; padding: 4px 10px">Processes</span><span style="color: #7F8BA3">→</span><span class="chip" style="font-size: 12px; padding: 4px 10px">Gaps</span><span style="color: #7F8BA3">→</span><span style="padding: 4px 10px; border-radius: 999px; border: 1px solid #6AA8FF; color: #6AA8FF">Functional scope</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px">
+<p style="margin: 0; color: #A3AEC4"><strong style="color: #E8EDF7; font-weight: 600">Challenge: </strong>define what to move to D365 F&amp;O in a multinational group that keeps part of its operation in SAP.</p>
+<p style="margin: 0; color: #A3AEC4"><strong style="color: #E8EDF7; font-weight: 600">What I did: </strong>process mapping, fit-gap analysis and functional scope definition from the discovery stage.</p>
+<p style="margin: 0; color: #A3AEC4"><strong style="color: #6AA8FF; font-weight: 600">Expected result: </strong>a clear, agreed scope before building.</p>
+</div>
+</article>
+
+<article class="caso" data-p="dev" style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 18px; padding: 28px; background: #10172A; border: 1px solid #22304D; border-radius: 20px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #A3AEC4">Migration · several clients</span>
+<span style="padding: 2px 10px; border-radius: 999px; background: #1C2742; color: #C9D2E3; font-size: 12px; font-weight: 600">Completed</span>
+</div>
+<span class="rel" style="align-self: flex-start; padding: 2px 10px; border-radius: 999px; background: #6AA8FF; color: #0A0F1C; font-size: 12px; font-weight: 600">Relevant for this profile</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 600; line-height: 1.25">From AX 2012 to Dynamics 365 F&amp;O</h3>
+<div aria-hidden="true" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 12px; font-family: 'JetBrains Mono', monospace">
+<span class="chip" style="font-size: 12px; padding: 4px 10px">AX 2012</span><span style="color: #7F8BA3">→</span><span class="chip" style="font-size: 12px; padding: 4px 10px">AOT objects</span><span style="color: #7F8BA3">→</span><span style="padding: 4px 10px; border-radius: 999px; border: 1px solid #6AA8FF; color: #6AA8FF">D365 F&amp;O</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px">
+<p style="margin: 0; color: #A3AEC4"><strong style="color: #E8EDF7; font-weight: 600">Challenge: </strong>preserve each client's customizations when moving from AX 2012 to D365 F&amp;O.</p>
+<p style="margin: 0; color: #A3AEC4"><strong style="color: #E8EDF7; font-weight: 600">What I did: </strong>I developed and extended tables, forms, classes, reports and data entities, and automated deployments.</p>
+<p style="margin: 0; color: #A3AEC4"><strong style="color: #6AA8FF; font-weight: 600">Result: </strong>30% less deployment time.</p>
+</div>
+</article>
+
+<article class="caso" data-p="dev" style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 18px; padding: 28px; background: #10172A; border: 1px solid #22304D; border-radius: 20px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #A3AEC4">In-house product · payments</span>
+<span style="padding: 2px 10px; border-radius: 999px; background: #1C2742; color: #C9D2E3; font-size: 12px; font-weight: 600">Completed</span>
+</div>
+<span class="rel" style="align-self: flex-start; padding: 2px 10px; border-radius: 999px; background: #6AA8FF; color: #0A0F1C; font-size: 12px; font-weight: 600">Relevant for this profile</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 600; line-height: 1.25">Electronic payments module</h3>
+<div aria-hidden="true" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 12px; font-family: 'JetBrains Mono', monospace">
+<span class="chip" style="font-size: 12px; padding: 4px 10px">Invoice</span><span style="color: #7F8BA3">→</span><span class="chip" style="font-size: 12px; padding: 4px 10px">Payment proposal</span><span style="color: #7F8BA3">→</span><span style="padding: 4px 10px; border-radius: 999px; border: 1px solid #6AA8FF; color: #6AA8FF">Bank file</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px">
+<p style="margin: 0; color: #A3AEC4"><strong style="color: #E8EDF7; font-weight: 600">Challenge: </strong>grow an electronic payments product for public and private clients in several countries.</p>
+<p style="margin: 0; color: #A3AEC4"><strong style="color: #E8EDF7; font-weight: 600">What I did: </strong>new features, reports and integrations, with functional and technical testing.</p>
+<p style="margin: 0; color: #A3AEC4"><strong style="color: #6AA8FF; font-weight: 600">Result: </strong>25% more efficiency in electronic payment processes.</p>
+</div>
+</article>
+
+</div>
+</section>
+
+<section id="experiencia" style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 5vw, 64px) clamp(20px, 5vw, 48px) 0; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 760px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #6AA8FF">Experience</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.12; letter-spacing: -0.015em">From X++ developer to functional consultant</h2>
+<p style="margin: 0; color: #A3AEC4">Tap a role to see the details.</p>
+</div>
+<div style="display: flex; flex-direction: column">
+
+<details open style="border-top: 1px solid #1A2440;">
+<summary style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 40px; padding: 16px 0; min-height: 44px">
+<span style="flex: 1 1 200px; max-width: 260px; display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #6AA8FF">Jan 2026 – present</span>
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600">Deloitte</span></span>
+<span style="flex: 999 1 520px; min-width: 0; display: flex; align-items: center; gap: 16px"><h3 style="margin: 0; flex: 1 1 auto; min-width: 0; font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600; line-height: 1.3">Senior Dynamics 365 F&amp;O Consultant · Functional and ERP solutions</h3><span class="mas" aria-hidden="true" style="flex: none; font-size: 26px; line-height: 1; color: #6AA8FF">+</span></span>
+</summary>
+<div style="display: flex; flex-wrap: wrap; gap: 0 40px; padding: 0 0 22px"><span aria-hidden="true" style="flex: 1 1 200px; max-width: 260px"></span><div style="flex: 999 1 520px; min-width: 0"><ul style="margin: 0; padding-left: 20px; color: #A3AEC4; display: flex; flex-direction: column; gap: 8px">
+<li>D365 F&amp;O implementation for a multinational retail client in 5 Latin American countries, from needs analysis to go-live; I help define the support model for 2027.</li>
+<li>Discovery for a multinational direct sales group in Mexico that complements its SAP operation: processes, fit-gap analysis and functional scope.</li>
+<li>Configuration and testing of purchase requisitions and approval workflows in UAT environments, from request to approval.</li>
+<li>Presales-to-delivery handover with functional documentation, scope and estimates, coordinating development, architecture, sales and business teams.</li>
+</ul></div></div>
+</details>
+
+<details style="border-top: 1px solid #1A2440;">
+<summary style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 40px; padding: 16px 0; min-height: 44px">
+<span style="flex: 1 1 200px; max-width: 260px; display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #6AA8FF">May 2025 – Jan 2026</span>
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600">Diit</span>
+<span style="font-size: 13px; color: #7F8BA3">Alongside Excelia from May to August 2025</span></span>
+<span style="flex: 999 1 520px; min-width: 0; display: flex; align-items: center; gap: 16px"><h3 style="margin: 0; flex: 1 1 auto; min-width: 0; font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600; line-height: 1.3">Dynamics 365 F&amp;O Developer · Functional and account management</h3><span class="mas" aria-hidden="true" style="flex: none; font-size: 26px; line-height: 1; color: #6AA8FF">+</span></span>
+</summary>
+<div style="display: flex; flex-wrap: wrap; gap: 0 40px; padding: 0 0 22px"><span aria-hidden="true" style="flex: 1 1 200px; max-width: 260px"></span><div style="flex: 999 1 520px; min-width: 0"><ul style="margin: 0; padding-left: 20px; color: #A3AEC4; display: flex; flex-direction: column; gap: 8px">
+<li>Strategic account management as the link between clients and internal teams, aligning SLAs, requirements and roadmaps.</li>
+<li>Custom solutions and integrations with external systems that improved traceability and operational efficiency by 20%.</li>
+<li>Coordination of UAT, QA and regression testing across 3 environments: development, UAT and production.</li>
+</ul></div></div>
+</details>
+
+<details style="border-top: 1px solid #1A2440;">
+<summary style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 40px; padding: 16px 0; min-height: 44px">
+<span style="flex: 1 1 200px; max-width: 260px; display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #6AA8FF">Sep 2024 – Aug 2025</span>
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600">Excelia</span></span>
+<span style="flex: 999 1 520px; min-width: 0; display: flex; align-items: center; gap: 16px"><h3 style="margin: 0; flex: 1 1 auto; min-width: 0; font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600; line-height: 1.3">Dynamics 365 F&amp;O Developer · Functional and QA</h3><span class="mas" aria-hidden="true" style="flex: none; font-size: 26px; line-height: 1; color: #6AA8FF">+</span></span>
+</summary>
+<div style="display: flex; flex-wrap: wrap; gap: 0 40px; padding: 0 0 22px"><span aria-hidden="true" style="flex: 1 1 200px; max-width: 260px"></span><div style="flex: 999 1 520px; min-width: 0"><ul style="margin: 0; padding-left: 20px; color: #A3AEC4; display: flex; flex-direction: column; gap: 8px">
+<li>Features, reports and integrations that increased the efficiency of electronic payment processes by 25%.</li>
+<li>Evolution of the electronic payments module, the company's own product, with new features for its clients.</li>
+<li>Functional and technical testing for public and private clients operating in several countries.</li>
+</ul></div></div>
+</details>
+
+<details style="border-top: 1px solid #1A2440;">
+<summary style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 40px; padding: 16px 0; min-height: 44px">
+<span style="flex: 1 1 200px; max-width: 260px; display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #6AA8FF">Jun 2022 – Sep 2024</span>
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600">Alfa People</span></span>
+<span style="flex: 999 1 520px; min-width: 0; display: flex; align-items: center; gap: 16px"><h3 style="margin: 0; flex: 1 1 auto; min-width: 0; font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600; line-height: 1.3">Dynamics 365 F&amp;O Developer</h3><span class="mas" aria-hidden="true" style="flex: none; font-size: 26px; line-height: 1; color: #6AA8FF">+</span></span>
+</summary>
+<div style="display: flex; flex-wrap: wrap; gap: 0 40px; padding: 0 0 22px"><span aria-hidden="true" style="flex: 1 1 200px; max-width: 260px"></span><div style="flex: 999 1 520px; min-width: 0"><ul style="margin: 0; padding-left: 20px; color: #A3AEC4; display: flex; flex-direction: column; gap: 8px">
+<li>AX 2012 to D365 F&amp;O migrations extending AOT objects: tables, forms, queries, classes, reports and data entities.</li>
+<li>30% less deployment time thanks to process automation and code optimization.</li>
+<li>Resolution of incidents in public budgeting, electronic payments and Latin American localizations.</li>
+</ul></div></div>
+</details>
+
+<details style="border-top: 1px solid #1A2440; border-bottom: 1px solid #1A2440;">
+<summary style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 40px; padding: 16px 0; min-height: 44px">
+<span style="flex: 1 1 200px; max-width: 260px; display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #6AA8FF">Apr 2021 – Jun 2022</span>
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600">Ibagué City Hall</span></span>
+<span style="flex: 999 1 520px; min-width: 0; display: flex; align-items: center; gap: 16px"><h3 style="margin: 0; flex: 1 1 auto; min-width: 0; font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600; line-height: 1.3">IT Lead and Web Development Engineer</h3><span class="mas" aria-hidden="true" style="flex: none; font-size: 26px; line-height: 1; color: #6AA8FF">+</span></span>
+</summary>
+<div style="display: flex; flex-wrap: wrap; gap: 0 40px; padding: 0 0 22px"><span aria-hidden="true" style="flex: 1 1 200px; max-width: 260px"></span><div style="flex: 999 1 520px; min-width: 0"><ul style="margin: 0; padding-left: 20px; color: #A3AEC4; display: flex; flex-direction: column; gap: 8px">
+<li>Coordination of IT operations across 3 areas: programming, databases and web solutions.</li>
+<li>Administration of the PISAMI platform and training of its users.</li>
+<li>Improvements to property tax management supported by the organization's information systems.</li>
+</ul></div></div>
+</details>
+
+</div>
+</section>
+
+<section id="notas" style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 5vw, 64px) clamp(20px, 5vw, 48px) 0; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 760px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #6AA8FF">Notes and guides</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.12; letter-spacing: -0.015em">What I learn on projects, I share</h2>
+</div>
+<div style="display: flex; flex-direction: column; gap: 28px; padding: clamp(24px, 4vw, 40px); background: #10172A; border: 1px solid #22304D; border-radius: 22px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<div style="flex: 999 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<span style="align-self: flex-start; padding: 2px 10px; border-radius: 999px; border: 1px solid #6AA8FF; color: #6AA8FF; font-size: 12px; font-weight: 600">Interactive guide</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(24px, 2.8vw, 34px); line-height: 1.2">Procure-to-pay in Dynamics 365 F&amp;O</h3>
+<p style="margin: 0; max-width: 640px; color: #A3AEC4">Walk through the procurement cycle step by step: what happens at each stage, where it is done in the system, who does it and a tip from real projects.</p>
+</div>
+<a href="flujo.html" style="display: inline-flex; align-items: center; gap: 10px; height: 48px; padding: 0 22px; border-radius: 10px; background: #6AA8FF; color: #0A0F1C; font-weight: 600; font-size: 15px; flex: none">Explore the flow
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a>
+</div>
+<ol aria-label="Procurement cycle stages" style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px">
+<li style="flex: 1 1 140px; display: flex; flex-direction: column; gap: 2px; padding: 14px 16px; background: #0D1324; border: 1px solid #22304D; border-radius: 12px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7F8BA3">01</span><span style="font-weight: 600">Requisition</span></li>
+<li style="flex: 1 1 140px; display: flex; flex-direction: column; gap: 2px; padding: 14px 16px; background: #0D1324; border: 1px solid #22304D; border-radius: 12px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7F8BA3">02</span><span style="font-weight: 600">Approval</span></li>
+<li style="flex: 1 1 140px; display: flex; flex-direction: column; gap: 2px; padding: 14px 16px; background: #0D1324; border: 1px solid #22304D; border-radius: 12px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7F8BA3">03</span><span style="font-weight: 600">Order</span></li>
+<li style="flex: 1 1 140px; display: flex; flex-direction: column; gap: 2px; padding: 14px 16px; background: #0D1324; border: 1px solid #22304D; border-radius: 12px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7F8BA3">04</span><span style="font-weight: 600">Receipt</span></li>
+<li style="flex: 1 1 140px; display: flex; flex-direction: column; gap: 2px; padding: 14px 16px; background: #0D1324; border: 1px solid #22304D; border-radius: 12px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7F8BA3">05</span><span style="font-weight: 600">Invoice</span></li>
+<li style="flex: 1 1 140px; display: flex; flex-direction: column; gap: 2px; padding: 14px 16px; background: #0D1324; border: 1px solid #22304D; border-radius: 12px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7F8BA3">06</span><span style="font-weight: 600">Payment</span></li>
+</ol>
+</div>
+<a class="cc" href="https://www.linkedin.com/in/diegorozolozano/" style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 20px; padding: 20px 24px; background: #10172A; border: 1px solid #22304D; border-radius: 18px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 19px; font-weight: 600; line-height: 1.3">Let's connect on LinkedIn</span>
+<span style="font-size: 15px; color: #A3AEC4">That's where I share news about my projects and Dynamics 365.</span>
+<span aria-hidden="true" style="margin-left: auto; color: #6AA8FF">→</span>
+</a>
+</section>
+
+<section id="habilidades" style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 5vw, 64px) clamp(20px, 5vw, 48px) 0; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 760px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #6AA8FF">Skills and tools</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.12; letter-spacing: -0.015em">Functional and technical, in one profile</h2>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 16px; padding: 24px; background: #10172A; border: 1px solid #22304D; border-radius: 18px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 19px; font-weight: 600">Dynamics 365 and ERP</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span class="chip" data-p="fun ven">D365 Finance</span><span class="chip" data-p="fun ven">D365 Supply Chain Management</span><span class="chip" data-p="dev">Dynamics AX 2012</span><span class="chip" data-p="dev">AX 2012 → D365 migration</span><span class="chip" data-p="fun">Procurement and requisitions</span><span class="chip" data-p="fun dev">Electronic payments</span><span class="chip" data-p="fun">Public sector budgeting</span><span class="chip" data-p="fun dev">LATAM localizations</span><span class="chip" data-p="fun lid">Project management and accounting</span><span class="chip" data-p="fun">Approval workflows</span><span class="chip" data-p="dev">LCS</span><span class="chip" data-p="dev">Data entities (DMF)</span><span class="chip" data-p="dev">SSRS</span>
+</div>
+</div>
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 16px; padding: 24px; background: #10172A; border: 1px solid #22304D; border-radius: 18px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 19px; font-weight: 600">Functional and delivery</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span class="chip" data-p="fun ven">Requirements gathering</span><span class="chip" data-p="fun ven">Process analysis</span><span class="chip" data-p="fun ven">Fit-gap</span><span class="chip" data-p="fun lid ven">Functional documentation</span><span class="chip" data-p="fun">QA</span><span class="chip" data-p="fun lid">UAT</span><span class="chip" data-p="fun dev">Regression testing</span><span class="chip" data-p="fun">User training</span><span class="chip" data-p="ven lid">Presales to delivery</span><span class="chip" data-p="fun lid">Go-live</span><span class="chip" data-p="lid ven">Roadmaps</span><span class="chip" data-p="lid ven">SLA management</span>
+</div>
+</div>
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 16px; padding: 24px; background: #10172A; border: 1px solid #22304D; border-radius: 18px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 19px; font-weight: 600">Development and integration</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span class="chip" data-p="dev">X++</span><span class="chip" data-p="dev">C#</span><span class="chip" data-p="dev">JavaScript</span><span class="chip" data-p="dev">ASP.NET Core Web API</span><span class="chip" data-p="dev">SQL Server</span><span class="chip" data-p="dev">Oracle DB</span><span class="chip" data-p="dev">Dataverse</span><span class="chip" data-p="dev">REST</span><span class="chip" data-p="dev">SOAP</span><span class="chip" data-p="dev">Power Platform</span>
+</div>
+</div>
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 16px; padding: 24px; background: #10172A; border: 1px solid #22304D; border-radius: 18px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 19px; font-weight: 600">Methodologies and management</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span class="chip" data-p="lid">Scrum</span><span class="chip" data-p="lid">Kanban</span><span class="chip" data-p="lid">PMBOK</span><span class="chip" data-p="lid">Six Sigma</span><span class="chip" data-p="dev lid">DevOps</span><span class="chip" data-p="dev lid">Azure DevOps</span><span class="chip" data-p="lid">Jira</span>
+</div>
+</div>
+</div>
+</section>
+
+<section id="formacion" style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 5vw, 64px) clamp(20px, 5vw, 48px) 0; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 760px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #6AA8FF">Education</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.12; letter-spacing: -0.015em">Studies and continuous learning</h2>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<div style="flex: 1 1 300px; min-width: 0; padding: 24px 28px; border: 1px solid #22304D; border-radius: 18px; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7F8BA3">2024 – 2025</span>
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 600">Postgraduate Specialization in Project Management</span>
+<span style="font-size: 15px; color: #A3AEC4">Universidad del Tolima</span>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; padding: 24px 28px; border: 1px solid #22304D; border-radius: 18px; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7F8BA3">2014 – 2021</span>
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 600">Electronics Engineering</span>
+<span style="font-size: 15px; color: #A3AEC4">Universidad de Ibagué</span>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; padding: 24px 28px; border: 1px solid #22304D; border-radius: 18px; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7F8BA3">Languages</span>
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 600">Native Spanish · B1 English</span>
+<span style="font-size: 15px; color: #A3AEC4">Preparing for the TOEFL</span>
+</div>
+</div>
+<h3 style="margin: 8px 0 0; font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600">Courses and certificates</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 10px; padding: 24px 28px; background: #10172A; border: 1px solid #22304D; border-radius: 18px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7F8BA3">Anthropic Academy</span><span style="padding: 2px 10px; border-radius: 999px; background: #13284A; color: #9CC4FF; font-size: 12px; font-weight: 600">Completed</span></div>
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 600">Claude 101</span>
+<span style="font-size: 15px; color: #A3AEC4">Professional use of AI assistants in daily work.</span>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 10px; padding: 24px 28px; background: #10172A; border: 1px solid #22304D; border-radius: 18px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7F8BA3">Anthropic Academy</span><span style="padding: 2px 10px; border-radius: 999px; background: #3A2C10; color: #F5C16C; font-size: 12px; font-weight: 600">In progress</span></div>
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 600">Claude Platform 101</span>
+<span style="font-size: 15px; color: #A3AEC4">Integrating AI models through the API.</span>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 10px; padding: 24px 28px; background: #10172A; border: 1px solid #22304D; border-radius: 18px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7F8BA3">English</span><span style="padding: 2px 10px; border-radius: 999px; background: #3A2C10; color: #F5C16C; font-size: 12px; font-weight: 600">In progress</span></div>
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 600">TOEFL preparation</span>
+<span style="font-size: 15px; color: #A3AEC4">To work with teams and clients in English.</span>
+</div>
+</div>
+</section>
+
+<section id="contacto" style="max-width: 1200px; margin: 0 auto; padding: clamp(56px, 6vw, 64px) clamp(20px, 5vw, 48px); display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px 40px">
+<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 16px; max-width: 760px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #6AA8FF">Contact</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(32px, 4.4vw, 56px); line-height: 1.08; letter-spacing: -0.02em">Shall we talk about your Dynamics 365 project?</h2>
+<p style="margin: 0; font-size: 17px; color: #A3AEC4">Reach me whichever way you prefer. I reply in Spanish or English.</p>
+</div>
+<img src="../img/retrato.jpg" alt="Formal portrait of Diego Armando Rozo Lozano" width="640" height="800" style="display: block; width: 160px; height: 200px; object-fit: cover; border: 1px solid #22304D; border-radius: 16px; flex: none">
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<a class="cc" href="mailto:diegoarmandorozolozano@gmail.com" style="flex: 1.3 1 340px; min-width: 0; display: flex; align-items: center; gap: 16px; padding: 22px 24px; background: #10172A; border: 1px solid #22304D; border-radius: 16px">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6AA8FF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>
+<span style="display: flex; flex-direction: column; min-width: 0"><span style="font-size: 13px; color: #7F8BA3">Email</span><span style="font-weight: 500; font-size: 15px; overflow-wrap: break-word">diegoarmandorozolozano@gmail.com</span></span>
+</a>
+<a class="cc" href="https://www.linkedin.com/in/diegorozolozano/" style="flex: 1 1 300px; min-width: 0; display: flex; align-items: center; gap: 16px; padding: 22px 24px; background: #10172A; border: 1px solid #22304D; border-radius: 16px">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6AA8FF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M8 10v7"></path><path d="M8 7v.01"></path><path d="M12 17v-4a2 2 0 0 1 4 0v4"></path><path d="M12 10v7"></path></svg>
+<span style="display: flex; flex-direction: column; min-width: 0"><span style="font-size: 13px; color: #7F8BA3">LinkedIn</span><span style="font-weight: 500">linkedin.com/in/diegorozolozano</span></span>
+</a>
+<a class="cc" href="https://wa.me/573114504851" style="flex: 1 1 300px; min-width: 0; display: flex; align-items: center; gap: 16px; padding: 22px 24px; background: #10172A; border: 1px solid #22304D; border-radius: 16px">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6AA8FF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.7-5.2A8.5 8.5 0 1 1 21 12Z"></path></svg>
+<span style="display: flex; flex-direction: column; min-width: 0"><span style="font-size: 13px; color: #7F8BA3">WhatsApp</span><span style="font-weight: 500">+57 311 450 4851</span></span>
+</a>
+</div>
+<a id="cv" class="gh" href="../Diego_Armando_Rozo_Lozano_CV.pdf" download="Diego_Armando_Rozo_Lozano_CV.pdf" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; height: 48px; padding: 0 22px; border-radius: 10px; border: 1px solid #34446A; color: #E8EDF7; font-weight: 500; font-size: 15px">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"></path><path d="m7 10 5 5 5-5"></path><path d="M5 21h14"></path></svg>
+Download CV (PDF, Spanish)</a>
+</section>
+
+<footer style="border-top: 1px solid #1A2440; background: #0D1324">
+<div style="max-width: 1200px; margin: 0 auto; padding: 48px clamp(20px, 5vw, 48px) 24px; display: flex; flex-wrap: wrap; gap: 32px 48px">
+<div style="flex: 2 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; align-items: center; gap: 12px">
+<span style="width: 36px; height: 36px; border-radius: 9px; border: 1.5px solid #6AA8FF; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 14px; color: #6AA8FF">DR</span>
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 17px">Diego Armando Rozo Lozano</span>
+</div>
+<p style="margin: 0; max-width: 360px; font-size: 14px; color: #A3AEC4">Technical-functional specialist in Microsoft Dynamics 365 Finance &amp; Operations: development, functional analysis, projects and presales. Based in Colombia, with projects across Latin America.</p>
+</div>
+<nav aria-label="Footer navigation" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 8px; font-size: 14px">
+<span style="font-weight: 600; color: #E8EDF7; margin-bottom: 4px">Navigation</span>
+<a class="nl" href="#sobre-mi">About</a>
+<a class="nl" href="#casos">Project cases</a>
+<a class="nl" href="#experiencia">Experience</a>
+<a class="nl" href="flujo.html">Procurement flow guide</a>
+</nav>
+<div style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 8px; font-size: 14px">
+<span style="font-weight: 600; color: #E8EDF7; margin-bottom: 4px">Contact</span>
+<a class="nl" href="mailto:diegoarmandorozolozano@gmail.com">Email</a>
+<a class="nl" href="https://www.linkedin.com/in/diegorozolozano/">LinkedIn</a>
+<a class="nl" href="https://wa.me/573114504851">WhatsApp</a>
+<a class="nl" href="../Diego_Armando_Rozo_Lozano_CV.pdf" download="Diego_Armando_Rozo_Lozano_CV.pdf">CV (PDF, Spanish)</a>
+</div>
+</div>
+<div style="max-width: 1200px; margin: 0 auto; padding: 20px clamp(20px, 5vw, 48px) 28px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13px; color: #7F8BA3; border-top: 1px solid #1A2440">
+<span>© 2026 Diego Armando Rozo Lozano</span>
+<a class="nl" href="#inicio">Back to top</a>
+</div>
+</footer>
+
+</div>
+
+<script>
+(function () {
+  var raiz = document.getElementById('raiz');
+  function elegir(attr, dato) {
+    var botones = document.querySelectorAll('[' + attr + ']');
+    botones.forEach(function (b) {
+      b.addEventListener('click', function () {
+        raiz.setAttribute(dato, b.getAttribute(attr));
+        botones.forEach(function (o) { o.setAttribute('aria-pressed', o === b ? 'true' : 'false'); });
+      });
+    });
+  }
+  elegir('data-pbtn', 'data-perfil');
+  elegir('data-sbtn', 'data-paso');
+  var avance = document.getElementById('avance');
+  function alDesplazar() {
+    var total = document.documentElement.scrollHeight - window.innerHeight;
+    avance.style.width = (total > 0 ? Math.min(window.scrollY / total, 1) * 100 : 0) + '%';
+    var sec = '';
+    document.querySelectorAll('section[id]').forEach(function (s) {
+      if (s.id !== 'enfoque' && s.id !== 'inicio' && s.getBoundingClientRect().top <= 180) sec = s.id;
+    });
+    raiz.setAttribute('data-sec', sec);
+  }
+  window.addEventListener('scroll', alDesplazar, { passive: true });
+  alDesplazar();
+})();
+</script>
+<script>document.querySelectorAll('.idioma a[href*="lang="]').forEach(function (a) { a.addEventListener('click', function () { a.setAttribute('href', a.getAttribute('href').split('#')[0] + location.hash); }); });</script>
+</body>
+</html>
