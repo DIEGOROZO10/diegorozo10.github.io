@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Del pedido al pago en Dynamics 365 F&amp;O · Diego Rozo</title>
+<meta name="description" content="Guía interactiva del ciclo de compras en Dynamics 365 Finance and Operations, paso a paso.">
+<meta property="og:title" content="Del pedido al pago en Dynamics 365 F&amp;O · Diego Rozo">
+<meta property="og:description" content="Guía interactiva del ciclo de compras en Dynamics 365 Finance and Operations, paso a paso.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%230A0F1C'/%3E%3Ctext x='20' y='26' font-family='Arial' font-size='16' font-weight='700' text-anchor='middle' fill='%236AA8FF'%3EDR%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0A0F1C}
+*,*::before,*::after{box-sizing:border-box}
+h1,h2{text-wrap:balance}
+a{color:#E8EDF7;text-decoration:none}a:hover{color:#FFFFFF}
+.nl{color:#A3AEC4}.nl:hover{color:#E8EDF7}
+.st:hover{border-color:#4A5D88}
+.nb:hover{border-color:#6AA8FF}
+.nb:disabled{opacity:.45;cursor:default}
+</style>
+</head>
+<body>
+<div style="min-height: 100vh; background: #0A0F1C; color: #E8EDF7; font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.6">
+
+<header style="max-width: 1200px; margin: 0 auto; padding: 20px clamp(20px, 5vw, 48px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-sizing: border-box">
+<a href="index.html" style="display: flex; align-items: center; gap: 12px">
+<span style="width: 40px; height: 40px; border-radius: 10px; border: 1.5px solid #6AA8FF; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 15px; color: #6AA8FF">DR</span>
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 17px">Diego Rozo</span>
+</a>
+<a class="nl" href="index.html" style="display: inline-flex; align-items: center; gap: 8px; height: 44px; font-size: 14px">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"></path><path d="m11 18-6-6 6-6"></path></svg>
+Volver al inicio</a>
+</header>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: clamp(32px, 5vw, 64px) clamp(20px, 5vw, 48px) 40px; display: flex; flex-direction: column; gap: 18px; box-sizing: border-box">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #6AA8FF">Guía interactiva · Dynamics 365 F&amp;O</p>
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(38px, 5.4vw, 68px); line-height: 1.04; letter-spacing: -0.025em">Del pedido al pago</h1>
+<p style="margin: 0; max-width: 720px; font-size: 18px; color: #A3AEC4">Así fluye una compra en Dynamics 365 Finance and Operations. Elige una etapa para ver qué pasa, dónde se hace en el sistema, quién la hace y un consejo de proyecto.</p>
+</section>
+
+<section aria-label="Etapas" style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 48px); box-sizing: border-box">
+<div style="height: 4px; background: #1A2440; border-radius: 999px; margin-bottom: 20px; overflow: hidden"><div id="progreso" style="height: 4px; width: 17%; background: #6AA8FF; border-radius: 999px"></div></div>
+<div id="pasos" style="display: flex; flex-wrap: wrap; gap: 12px">
+</div>
+</section>
+
+<section aria-live="polite" style="max-width: 1200px; margin: 0 auto; padding: 32px clamp(20px, 5vw, 48px) 0; display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; box-sizing: border-box">
+
+<article style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 24px; padding: clamp(24px, 3.5vw, 40px); background: #10172A; border: 1px solid #22304D; border-radius: 22px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #6AA8FF" id="stepLabel">Paso 1 de 6</span>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(28px, 3vw, 38px); line-height: 1.15; letter-spacing: -0.015em" id="cur-title"></h2>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #8A96AD" id="cur-en"></span>
+</div>
+<p style="margin: 0; font-size: 17px; color: #C9D2E3" id="cur-what"></p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<div style="flex: 1 1 220px; min-width: 0; display: flex; flex-direction: column; gap: 6px; padding: 16px 18px; background: #0D1324; border: 1px solid #22304D; border-radius: 14px">
+<span style="font-size: 13px; color: #8A96AD">Quién lo hace</span>
+<span style="font-weight: 600" id="cur-who"></span>
+</div>
+<div style="flex: 1 1 220px; min-width: 0; display: flex; flex-direction: column; gap: 6px; padding: 16px 18px; background: #0D1324; border: 1px solid #22304D; border-radius: 14px">
+<span style="font-size: 13px; color: #8A96AD">Estado al terminar</span>
+<span style="font-weight: 600" id="cur-status"></span>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 13px; color: #8A96AD">Dónde se hace en D365 (menú en inglés)</span>
+<code style="display: block; padding: 14px 16px; background: #0D1324; border: 1px solid #22304D; border-radius: 12px; font-family: 'JetBrains Mono', monospace; font-size: 14px; line-height: 1.6; color: #E8EDF7; white-space: normal; overflow-wrap: anywhere" id="cur-where"></code>
+</div>
+<div style="display: flex; gap: 14px; padding: 18px 20px; background: #1A1A14; border: 1px solid #4A3D1C; border-radius: 14px">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F5B54A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><path d="M9 18h6"></path><path d="M10 21h4"></path><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3Z"></path></svg>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 13px; font-weight: 600; color: #F5B54A">Consejo de proyecto</span>
+<span style="color: #E3DCC8" id="cur-tip"></span>
+</div>
+</div>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding-top: 4px">
+<button type="button" class="nb" id="prev" style="display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 18px; border-radius: 10px; border: 1px solid #34446A; background: transparent; color: #E8EDF7; font: inherit; font-size: 15px; cursor: pointer">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"></path><path d="m11 18-6-6 6-6"></path></svg>
+Anterior</button>
+<button type="button" class="nb" id="next" style="display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 18px; border-radius: 10px; border: 1px solid #6AA8FF; background: #6AA8FF; color: #0A0F1C; font: inherit; font-size: 15px; font-weight: 600; cursor: pointer">Siguiente
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></button>
+</div>
+</article>
+
+<aside aria-label="Documentos del ejemplo" style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 16px; padding: 28px; background: #0D1324; border: 1px solid #22304D; border-radius: 22px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 20px">Documentos del ejemplo</h2>
+<p style="margin: 0; font-size: 14px; color: #8A96AD">Cómo cambia cada documento en esta etapa.</p>
+</div>
+<div id="docs" style="display: flex; flex-direction: column; gap: 16px"></div>
+<p style="margin: 4px 0 0; font-size: 13px; line-height: 1.55; color: #8A96AD">Números de documento ilustrativos. Las rutas de menú corresponden a la interfaz estándar en inglés y pueden variar según la versión y la configuración.</p>
+</aside>
+
+</section>
+
+<footer style="max-width: 1200px; margin: 0 auto; padding: 64px clamp(20px, 5vw, 48px) 40px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-top: 24px; border-top: 1px solid #1A2440; font-size: 14px; color: #7F8BA3">
+<span>Guía preparada por Diego Armando Rozo Lozano · Especialista técnico-funcional D365 F&amp;O</span>
+<a class="nl" href="index.html">Volver al inicio</a>
+</div>
+</footer>
+
+</div>
+
+<script>
+(function () {
+  var accent = '#6AA8FF';
+  const data = [
+      {
+        short: 'Requisición de compra',
+        en: 'Purchase requisition',
+        title: 'Alguien necesita comprar algo',
+        what: 'Un empleado, el preparador, registra lo que necesita: producto o categoría, cantidad, fecha requerida y centro de costo. Todavía no hay ningún compromiso con el proveedor.',
+        who: 'Preparador o solicitante',
+        status: 'Requisición en borrador (Draft)',
+        where: 'Procurement and sourcing › Purchase requisitions › All purchase requisitions',
+        tip: 'La categoría de compras define qué políticas, catálogos y reglas de aprobación aplican. Elegirla bien desde el inicio evita rechazos más adelante.'
+      },
+      {
+        short: 'Revisión y aprobación',
+        en: 'Workflow',
+        title: 'La solicitud pasa por aprobación',
+        what: 'Al enviarla, la requisición entra al flujo de aprobación configurado. Cada aprobador recibe un elemento de trabajo y puede aprobarla, rechazarla o pedir cambios.',
+        who: 'Aprobadores, según jerarquía o monto',
+        status: 'En revisión y luego aprobada (In review › Approved)',
+        where: 'Procurement and sourcing › Setup › Procurement and sourcing workflows',
+        tip: 'Si cambias el flujo de aprobación, las requisiciones ya enviadas siguen con la versión anterior. Recupera la solicitud y vuelve a enviarla para que tome la nueva configuración.'
+      },
+      {
+        short: 'Pedido de compra',
+        en: 'Purchase order',
+        title: 'La necesidad se convierte en pedido',
+        what: 'La requisición aprobada se libera y genera un pedido de compra al proveedor, con precios, entrega y condiciones de pago. Al confirmarlo queda el compromiso formal.',
+        who: 'Comprador o agente de compras',
+        status: 'Requisición cerrada (Closed) · pedido confirmado (Confirmed)',
+        where: 'Procurement and sourcing › Purchase requisitions › Release approved purchase requisitions',
+        tip: 'Activa la gestión de cambios en pedidos de compra si necesitas que cada modificación del pedido vuelva a pasar por aprobación.'
+      },
+      {
+        short: 'Recepción del producto',
+        en: 'Product receipt',
+        title: 'Llega la mercancía o el servicio',
+        what: 'Quien recibe registra las cantidades y la fecha. El inventario se actualiza y, si la empresa lo tiene configurado, se contabiliza el pasivo provisional.',
+        who: 'Almacén o quien recibe el servicio',
+        status: 'Línea del pedido recibida (Received)',
+        where: 'Purchase order › Receive › Product receipt',
+        tip: 'Registra recepciones parciales cuando llegue solo una parte: el pedido queda abierto por el saldo y la conciliación con la factura sigue siendo exacta.'
+      },
+      {
+        short: 'Factura de proveedor',
+        en: 'Vendor invoice',
+        title: 'Se registra y se concilia la factura',
+        what: 'Cuentas por pagar registra la factura y el sistema la compara con el pedido y la recepción. Precios y cantidades deben cuadrar dentro de las tolerancias definidas.',
+        who: 'Analista de cuentas por pagar',
+        status: 'Línea del pedido facturada (Invoiced)',
+        where: 'Accounts payable › Invoices › Pending vendor invoices',
+        tip: 'Define la política de conciliación, de dos o tres vías, y las tolerancias de precio. Así las diferencias se detienen antes de contabilizar, no después.'
+      },
+      {
+        short: 'Pago al proveedor',
+        en: 'Vendor payment',
+        title: 'Se paga y se cierra el ciclo',
+        what: 'Tesorería agrupa las facturas vencidas en una propuesta de pago, genera el archivo para el banco y contabiliza el pago. La factura queda liquidada.',
+        who: 'Tesorería',
+        status: 'Factura liquidada (Settled)',
+        where: 'Accounts payable › Payments › Vendor payment journal',
+        tip: 'Con pagos electrónicos, valida el formato del archivo bancario en un ambiente de pruebas antes de producción: un error de formato puede hacer que el banco rechace el lote completo.'
+      }
+    ];
+    const docDefs = [
+      { name: 'Requisición de compra', num: 'PR-000123', by: ['Borrador', 'Aprobada', 'Cerrada', 'Cerrada', 'Cerrada', 'Cerrada'], changed: [0, 1, 2] },
+      { name: 'Pedido de compra', num: 'PO-000456', by: ['Aún no existe', 'Aún no existe', 'Confirmado', 'Recibido', 'Facturado', 'Facturado'], changed: [2, 3, 4] },
+      { name: 'Factura de proveedor', num: 'INV-7781', by: ['Aún no existe', 'Aún no existe', 'Aún no existe', 'Aún no existe', 'Registrada', 'Pagada'], changed: [4, 5] }
+    ];
+    
+  var total = data.length, i = 0;
+  var $ = function (id) { return document.getElementById(id); };
+  var pasos = data.map(function (d, k) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'st';
+    b.style.cssText = 'flex:1 1 160px;min-height:92px;display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:14px 16px;text-align:left;cursor:pointer;font:inherit;color:#E8EDF7;border-radius:14px;border:1.5px solid';
+    var mono = "font-family:'JetBrains Mono',monospace;font-size:12px";
+    [[String(k + 1).padStart(2, '0'), mono], [d.short, 'font-weight:600;font-size:16px;line-height:1.3'], [d.en, mono + ';color:#8A96AD']].forEach(function (t) {
+      var s = document.createElement('span'); s.textContent = t[0]; s.style.cssText = t[1]; b.appendChild(s);
+    });
+    b.addEventListener('click', function () { i = k; pintar(); });
+    $('pasos').appendChild(b);
+    return b;
+  });
+  function pintar() {
+    pasos.forEach(function (b, k) {
+      b.setAttribute('aria-pressed', k === i ? 'true' : 'false');
+      b.style.borderColor = k === i ? accent : (k < i ? '#34446A' : '#22304D');
+      b.style.background = k === i ? '#14203A' : '#10172A';
+      b.firstChild.style.color = k <= i ? accent : '#8A96AD';
+    });
+    var cur = data[i];
+    ['title', 'en', 'what', 'who', 'status', 'where', 'tip'].forEach(function (k) { $('cur-' + k).textContent = cur[k]; });
+    $('stepLabel').textContent = 'Paso ' + (i + 1) + ' de ' + total;
+    $('progreso').style.width = Math.round(((i + 1) / total) * 100) + '%';
+    $('prev').disabled = i === 0;
+    $('next').disabled = i === total - 1;
+    $('docs').textContent = '';
+    docDefs.forEach(function (d) {
+      var status = d.by[i], exists = status !== 'Aún no existe', now = d.changed.indexOf(i) !== -1;
+      var card = document.createElement('div');
+      card.style.cssText = 'display:flex;flex-direction:column;gap:10px;padding:16px 18px;border-radius:14px;background:#10172A;border:1px solid ' + (now ? accent : '#22304D');
+      var top = document.createElement('div');
+      top.style.cssText = 'display:flex;justify-content:space-between;align-items:baseline;gap:12px';
+      var n = document.createElement('span'); n.textContent = d.name; n.style.fontWeight = '600';
+      var num = document.createElement('span'); num.textContent = exists ? d.num : '—';
+      num.style.cssText = "font-family:'JetBrains Mono',monospace;font-size:12px;color:#8A96AD;white-space:nowrap";
+      var pill = document.createElement('span'); pill.textContent = status;
+      pill.style.cssText = 'align-self:flex-start;padding:4px 12px;border-radius:999px;font-size:13px;font-weight:600;color:' + (now ? '#0A0F1C' : (exists ? '#C9D2E3' : '#8A96AD')) + ';background:' + (now ? accent : (exists ? '#1C2742' : 'transparent'));
+      top.appendChild(n); top.appendChild(num); card.appendChild(top); card.appendChild(pill);
+      $('docs').appendChild(card);
+    });
+  }
+  $('prev').addEventListener('click', function () { if (i > 0) { i--; pintar(); } });
+  $('next').addEventListener('click', function () { if (i < total - 1) { i++; pintar(); } });
+  pintar();
+})();
+</script>
+</body>
+</html>
